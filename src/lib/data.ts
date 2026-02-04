@@ -1,0 +1,35 @@
+export const baseIngredients = [
+    { id: 'i1', name: 'Aceite (Óleo)', baseQty: 1000, unit: 'ml', cat: 'Base' },
+    { id: 'i2', name: 'Alcohol', baseQty: 1000, unit: 'ml', cat: 'Base' },
+    { id: 'i3', name: 'Soda Cáustica', baseQty: 350, unit: 'g', cat: 'Químico' },
+    { id: 'i4', name: 'Agua (para disolver soda)', baseQty: 350, unit: 'ml', cat: 'Químico' },
+    { id: 'i5', name: 'Agua Caliente', baseQty: 2000, unit: 'ml', cat: 'Dilución' },
+    { id: 'i6', name: 'Agua Fría', baseQty: 2000, unit: 'ml', cat: 'Dilución' },
+    { id: 'i7', name: 'Agua (para mezcla de sales)', baseQty: 2000, unit: 'ml', cat: 'Sales' },
+    { id: 'i15', name: 'Bicarbonato', baseQty: 100, unit: 'g', cat: 'Sales' },
+    { id: 'i16', name: 'Sal', baseQty: 100, unit: 'g', cat: 'Sales' },
+    { id: 'i8', name: 'Agua Sanitaria (Agua de Han)', baseQty: 100, unit: 'ml', cat: 'Limpieza' },
+    { id: 'i9', name: 'Colorante', baseQty: 1, unit: 'tapa', cat: 'Estética' },
+    { id: 'i10', name: 'Barrilha Leve', baseQty: 3, unit: 'cucharadas', cat: 'Estructura' },
+    { id: 'i11', name: 'Esencia Omo', baseQty: 3, unit: 'tapas', cat: 'Aroma' },
+    { id: 'i12', name: 'Lauril', baseQty: 100, unit: 'ml', cat: 'Espuma' },
+    { id: 'i13', name: 'Jabón Líquido de Fregar', baseQty: 500, unit: 'ml', cat: 'Refuerzo' },
+    { id: 'i14', name: 'Azúcar', baseQty: 100, unit: 'g', cat: 'Estabilizante' },
+  ];
+  
+  export const steps = [
+    { id: 's1', letter: 'A+B', title: 'Mezcla Base', desc: 'Mezclar Aceite + Alcohol. En paralelo, disolver Soda en el agua.' },
+    { id: 's2', letter: 'REPOSO', title: 'Tiempo Soda', desc: 'Dejar reposar la soda 10 min hasta que aclare.' },
+    { id: 's3', letter: 'TRAZA', title: 'Punto de Trapo', desc: 'Unir aceite y soda. Batir hasta que espese (punto de traza).' },
+    { id: 's4', letter: 'C', title: 'Dilución', desc: 'Agregar Agua Caliente poco a poco.' },
+    { id: 's5', letter: 'D', title: 'Choque Térmico', desc: 'Agregar primer lote de Agua Fría.' },
+    { id: 's6', letter: 'F', title: 'Solución Sales', desc: 'Disolver Bicarbonato y Sal en los 2L de agua y agregar a la mezcla.' },
+    { id: 's7', letter: 'G', title: 'Limpieza', desc: 'Agregar Agua Sanitaria (Agua de Han).' },
+    { id: 's8', letter: 'M', title: 'Color', desc: 'Incorporar colorante a gusto.' },
+    { id: 's9', letter: 'P', title: 'Estructura', desc: 'Agregar Barrilha Leve.' },
+    { id: 's10', letter: 'O', title: 'Fragancia', desc: 'Agregar Esencia Omo.' },
+    { id: 's11', letter: 'X', title: 'Espuma', desc: 'Agregar el Lauril.' },
+    { id: 's12', letter: 'L', title: 'Refuerzo', desc: 'Agregar el Jabón Líquido de Fregar.' },
+    { id: 's13', letter: 'Z', title: 'Finalización', desc: 'Agregar Azúcar (en gramos). Mezclar bien y embotellar.' },
+  ];
+  
