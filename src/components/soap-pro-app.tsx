@@ -42,7 +42,7 @@ export function SoapProApp() {
   const calculateQty = (baseQty: number) => {
     const ratio = targetVolume / baseYield;
     const result = baseQty * ratio;
-    return result % 1 === 0 ? result.toLocaleString() : result.toFixed(1);
+    return result % 1 === 0 ? result.toString() : result.toFixed(1);
   };
 
   const startSodaTimer = () => {
